@@ -1,0 +1,15 @@
+import { Banner } from "./Banner";
+import { Contact } from "./Contact";
+import { Faq } from "./Faq";
+import { Footer } from "./Footer";
+import { Header } from "./Header";
+import { Hero } from "./Hero";
+import { Journey } from "./Journey";
+import { Planner } from "./Planner";
+import { Problem } from "./Problem";
+import { Ruler } from "./Ruler";
+import { Services } from "./Services";
+import { SmoothScroll } from "./SmoothScroll";
+import { Steps } from "./Steps";
+import { Warranties } from "./Warranties";
+export const Page = () => <><a href="#main" className="sr-only z-60 bg-ink px-5 py-3 font-semibold text-white focus:not-sr-only focus:fixed focus:left-4 focus:top-4">Skip to content</a><Header /><main id="main" tabIndex={-1} className="outline-none"><Hero /><Problem /><Journey /><Steps /><Services /><Planner /><Warranties /><Banner /><Faq /><Contact /></main><Footer /><Ruler /><SmoothScroll /></>;
